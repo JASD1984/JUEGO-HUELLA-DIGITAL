@@ -1,0 +1,26 @@
+<svg width="320" height="240" viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="32" y1="24" x2="288" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E1B46"/>
+      <stop offset="1" stop-color="#081029"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="60" y1="60" x2="260" y2="180" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6DF2FF" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#FF7BBA" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+  <rect x="20" y="16" width="280" height="208" rx="24" fill="url(#bg)" stroke="rgba(109,242,255,0.35)" stroke-width="2"/>
+  <rect x="48" y="48" width="224" height="112" rx="12" fill="rgba(8,19,52,0.9)" stroke="rgba(109,242,255,0.4)"/>
+  <path d="M72 88H248" stroke="rgba(109,242,255,0.5)" stroke-width="2" stroke-dasharray="6 8"/>
+  <circle cx="116" cy="104" r="28" fill="rgba(109,242,255,0.12)" stroke="rgba(109,242,255,0.45)" stroke-width="2"/>
+  <circle cx="116" cy="104" r="12" fill="rgba(255,123,186,0.42)"/>
+  <path d="M170 76H232" stroke="rgba(255,219,102,0.8)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M170 96H232" stroke="rgba(109,242,255,0.75)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M170 116H212" stroke="rgba(255,123,186,0.75)" stroke-width="4" stroke-linecap="round"/>
+  <rect x="48" y="176" width="224" height="24" rx="12" fill="rgba(109,242,255,0.15)" stroke="rgba(109,242,255,0.45)" stroke-dasharray="10 6"/>
+  <circle cx="96" cy="188" r="6" fill="#6DF2FF"/>
+  <circle cx="120" cy="188" r="6" fill="#FF7BBA"/>
+  <circle cx="144" cy="188" r="6" fill="#FFD166"/>
+  <path d="M160 200C160 194 168 188 176 188H232" stroke="rgba(255,123,186,0.6)" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 6"/>
+  <rect x="132" y="24" width="56" height="8" rx="4" fill="rgba(109,242,255,0.35)"/>
+</svg>
