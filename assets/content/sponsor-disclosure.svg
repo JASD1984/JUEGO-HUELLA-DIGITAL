@@ -1,0 +1,22 @@
+<svg width="320" height="240" viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sponsorBg" x1="40" y1="24" x2="280" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101F46"/>
+      <stop offset="1" stop-color="#070D23"/>
+    </linearGradient>
+    <linearGradient id="labelGlow" x1="96" y1="84" x2="224" y2="156" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6DF2FF"/>
+      <stop offset="1" stop-color="#FFD166"/>
+    </linearGradient>
+  </defs>
+  <rect x="26" y="20" width="268" height="200" rx="26" fill="url(#sponsorBg)" stroke="rgba(109,242,255,0.4)" stroke-width="2"/>
+  <rect x="72" y="64" width="176" height="64" rx="18" fill="rgba(12,28,64,0.85)" stroke="rgba(109,242,255,0.35)" stroke-width="2"/>
+  <text x="92" y="104" fill="#F4F7FF" font-family="Inter, sans-serif" font-size="20" font-weight="600">POST PROFESIONAL</text>
+  <rect x="96" y="132" width="128" height="40" rx="16" fill="rgba(255,123,186,0.16)" stroke="rgba(255,123,186,0.35)" stroke-width="2"/>
+  <text x="112" y="158" fill="#FF7BBA" font-family="Inter, sans-serif" font-size="16" font-weight="600">#Publicidad</text>
+  <path d="M84 188H236" stroke="rgba(109,242,255,0.25)" stroke-width="3" stroke-dasharray="10 12" stroke-linecap="round"/>
+  <rect x="112" y="44" width="96" height="20" rx="10" fill="rgba(109,242,255,0.2)"/>
+  <path d="M88 72H248" stroke="url(#labelGlow)" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="96" cy="60" r="6" fill="#6DF2FF"/>
+  <circle cx="224" cy="60" r="6" fill="#FF7BBA"/>
+</svg>
