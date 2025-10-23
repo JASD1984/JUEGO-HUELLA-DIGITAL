@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ciudadanía e Identidad Digital · Misión Huella Responsable</title>
+    <meta
+      name="description"
+      content="Simulación interactiva para desarrollar ciudadanía e identidad digital profesional, centrada en la gestión de datos personales y la huella digital."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <div class="scanlines"></div>
+    <div class="app-shell">
+      <div class="background-shapes">
+        <div class="shape shape1"></div>
+        <div class="shape shape2"></div>
+        <div class="shape shape3"></div>
+        <div class="shape shape4"></div>
+        <div class="shape shape5"></div>
+        <div class="shape shape6"></div>
+      </div>
+      <header class="topbar">
+        <div class="topbar__profile">
+          <div class="topbar__avatar">CI</div>
+          <div>
+            <p class="topbar__title">Ciudadanía Digital</p>
+            <p class="topbar__subtitle">Simulador · Huella Responsable</p>
+          </div>
+        </div>
+        <div class="topbar__status">
+          <span class="topbar__level">Nivel 1</span>
+          <div class="topbar__xp">
+            <span class="topbar__xp-bar"></span>
+            <span class="topbar__xp-label">XP 250/500</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="app-body">
+        <aside class="app-sidebar">
+          <nav class="sidebar-nav">
+            <h2 class="sidebar-nav__title">Panel</h2>
+            <button type="button" class="sidebar-nav__item sidebar-nav__item--active">Simulación</button>
+          </nav>
+          <div class="sidebar-settings">
+            <h3>Ambientación</h3>
+            <button
+              id="toggle-audio"
+              class="sidebar-toggle"
+              type="button"
+              aria-pressed="false"
+              aria-label="Activar ambientación sonora"
+            >
+              Música · OFF
+            </button>
+          </div>
+        </aside>
+
+        <main class="app-main">
+          <section class="hero">
+            <div class="hero__content">
+              <p class="hero__tag">Zona de misión</p>
+              <h1>Ciudadanía e Identidad Digital: Misión Huella Responsable</h1>
+              <p>
+                Diseñado para comunidades profesionales y aulas avanzadas, este simulador recrea
+                decisiones estratégicas en redes sociales y plataformas laborales. Gestiona
+                solicitudes, contenidos y colaboraciones equilibrando reputación, privacidad y
+                respuesta ante incidentes.
+              </p>
+              <div class="hero__actions">
+                <button id="start-mission" class="primary" type="button">Iniciar misión</button>
+              </div>
+            </div>
+            <aside class="hero__aside">
+              <h2>Checklist inicial</h2>
+              <ul>
+                <li>Huella digital como activo profesional medible.</li>
+                <li>Protocolos para publicaciones, menciones y etiquetados críticos.</li>
+                <li>Respuesta reputacional y legal en redes sociales.</li>
+                <li>Ética y límites al compartir datos y colaborar en línea.</li>
+              </ul>
+            </aside>
+          </section>
+
+          <section id="mission-control" class="panel panel--score">
+            <header>
+              <h2>Panel de impacto</h2>
+              <p>
+                Visualiza en tiempo real el efecto de tus acciones sobre tres indicadores clave de
+                ciudadanía digital en entornos sociales. Apunta a mantenerlos al&nbsp;80&nbsp;% o
+                más para sostener una presencia profesional saludable.
+              </p>
+            </header>
+            <div class="score-grid">
+              <article class="score-card" data-metric="reputation">
+                <h3>Reputación profesional</h3>
+                <p>Cómo te perciben clientes, empleadores y colegas.</p>
+                <div class="score-meter">
+                  <div class="score-value" id="score-reputation">65</div>
+                </div>
+              </article>
+              <article class="score-card" data-metric="privacy">
+                <h3>Protección de datos</h3>
+                <p>Grado de control sobre información sensible y privacidad.</p>
+                <div class="score-meter">
+                  <div class="score-value" id="score-privacy">65</div>
+                </div>
+              </article>
+              <article class="score-card" data-metric="resilience">
+                <h3>Resiliencia digital</h3>
+                <p>Capacidad de respuesta ante incidentes y crisis de identidad.</p>
+                <div class="score-meter">
+                  <div class="score-value" id="score-resilience">65</div>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section id="scenario-lab" class="panel panel--scenario">
+            <header class="panel__header">
+              <div>
+                <h2>Laboratorio de Escenarios</h2>
+                <p>
+                  Analiza cada situación típica en redes sociales y ecosistemas profesionales.
+                  Selecciona la respuesta más equilibrada y observa el impacto inmediato en tu
+                  huella digital multidimensional.
+                </p>
+              </div>
+              <div class="progress" aria-live="polite">
+                <span id="progress-index">Misión pendiente</span>
+              </div>
+            </header>
+
+            <article id="scenario-card" class="scenario" aria-live="polite">
+              <figure class="scenario__visual-wrapper">
+                <img
+                  id="scenario-visual"
+                  src="assets/content/mission-briefing.svg"
+                  alt="Briefing de misión en espera de activación"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <div class="scenario__details">
+                <h3 id="scenario-title"></h3>
+                <p id="scenario-description"></p>
+                <ul id="scenario-choices" class="choices"></ul>
+                <div id="scenario-feedback" class="feedback" hidden></div>
+              </div>
+            </article>
+
+            <footer class="scenario__footer">
+              <button id="next-scenario" class="primary" type="button" disabled>
+                Siguiente escenario
+              </button>
+            </footer>
+          </section>
+
+          <section id="intel-hub" class="panel panel--intel">
+            <header>
+              <h2>Centro de Inteligencia de Datos</h2>
+              <p>
+                Consolida aprendizajes con guías prácticas, checklist profesional y recursos
+                aplicables a proyectos reales.
+              </p>
+            </header>
+            <div class="intel-grid">
+              <article class="intel-card">
+                <h3>Checklist de identidad profesional</h3>
+                <ul>
+                  <li>Audita perfiles en LinkedIn, X, GitHub y portafolios cada trimestre.</li>
+                  <li>Clasifica qué contenidos son públicos, restringidos o exclusivos para comunidades.</li>
+                  <li>Activa MFA, llaves físicas y alertas de inicio de sesión para cuentas críticas.</li>
+                  <li>Prepara guiones de respuesta para hilos virales, comentarios tóxicos y reportes.</li>
+                </ul>
+              </article>
+              <article class="intel-card">
+                <h3>Mapa de datos personales</h3>
+                <p>
+                  Clasifica la información que produces o compartes en tres capas:
+                </p>
+                <ol>
+                  <li><strong>Explicita:</strong> posts, vídeos, comentarios y repos públicos.</li>
+                  <li><strong>Derivada:</strong> métricas de engagement, relaciones y reputación algorítmica.</li>
+                  <li><strong>Oculta:</strong> metadatos, tokens de acceso, historiales de mensajes directos.</li>
+                </ol>
+              </article>
+              <article class="intel-card">
+                <h3>Recursos recomendados</h3>
+                <dl>
+                  <dt>LinkedIn Brand Safety Playbook</dt>
+                  <dd>Guías para gobernar campañas y riesgos reputacionales.</dd>
+                  <dt>Manual INCIBE Redes Sociales</dt>
+                  <dd>Identidad, fraudes y ciberacoso en entornos laborales.</dd>
+                  <dt>Framework de Advocacy Digital</dt>
+                  <dd>Estrategias para activar embajadores internos con métricas claras.</dd>
+                </dl>
+              </article>
+            </div>
+          </section>
+
+          <section id="mission-summary" class="panel panel--summary">
+            <header>
+              <h2>Resumen ejecutivo</h2>
+              <p>
+                Al completar los escenarios podrás descargar un informe con tu desempeño,
+                aprendizajes sobre redes sociales profesionales y próximos pasos accionables.
+              </p>
+            </header>
+            <div class="summary-actions">
+              <button id="generate-report" class="secondary" type="button" disabled>
+                Generar informe descargable
+              </button>
+              <button id="reset-mission" class="link" type="button">Reiniciar misión</button>
+            </div>
+            <div id="reflection-log" class="reflection" hidden>
+              <h3>Bitácora de decisiones</h3>
+              <ul id="reflection-entries"></ul>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <p>
+        Proyecto educativo creado para reforzar competencias de ciudadanía e identidad digital
+        responsable. Licencia Julio Alberto Salto Díaz.
+      </p>
+    </footer>
+
+    <script src="assets/js/game.js" defer></script>
+  </body>
+</html>
