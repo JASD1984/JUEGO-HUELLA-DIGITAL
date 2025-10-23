@@ -1,0 +1,24 @@
+<svg width="320" height="240" viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="impBg" x1="40" y1="28" x2="280" y2="212" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111F46"/>
+      <stop offset="1" stop-color="#080E22"/>
+    </linearGradient>
+    <linearGradient id="impMask" x1="112" y1="80" x2="208" y2="160" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6DF2FF"/>
+      <stop offset="1" stop-color="#FF7BBA"/>
+    </linearGradient>
+  </defs>
+  <rect x="28" y="24" width="264" height="192" rx="28" fill="url(#impBg)" stroke="rgba(109,242,255,0.4)" stroke-width="2"/>
+  <path d="M160 72C120 72 96 104 96 132C96 156 116 176 140 184C148 186.667 152 188 160 188C168 188 172 186.667 180 184C204 176 224 156 224 132C224 104 200 72 160 72Z" fill="rgba(12,30,64,0.95)" stroke="rgba(109,242,255,0.45)" stroke-width="3"/>
+  <path d="M132 116C132 123.732 125.732 130 118 130C110.268 130 104 123.732 104 116C104 108.268 110.268 102 118 102C125.732 102 132 108.268 132 116Z" fill="#6DF2FF" fill-opacity="0.5"/>
+  <path d="M216 116C216 123.732 209.732 130 202 130C194.268 130 188 123.732 188 116C188 108.268 194.268 102 202 102C209.732 102 216 108.268 216 116Z" fill="#FF7BBA" fill-opacity="0.5"/>
+  <path d="M140 144C147 152 153 156 160 156C167 156 173 152 180 144" stroke="url(#impMask)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M132 96L116 82" stroke="rgba(109,242,255,0.4)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M188 96L204 82" stroke="rgba(255,123,186,0.45)" stroke-width="4" stroke-linecap="round"/>
+  <rect x="96" y="60" width="128" height="20" rx="10" fill="rgba(255,255,255,0.08)"/>
+  <path d="M64 204H256" stroke="rgba(109,242,255,0.2)" stroke-width="2" stroke-dasharray="10 8"/>
+  <path d="M88 60L72 40" stroke="rgba(109,242,255,0.3)" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 6"/>
+  <path d="M232 60L248 40" stroke="rgba(255,123,186,0.3)" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 6"/>
+  <circle cx="160" cy="164" r="10" fill="#FFD166" fill-opacity="0.7"/>
+</svg>
