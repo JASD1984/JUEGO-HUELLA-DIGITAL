@@ -1,0 +1,26 @@
+<svg width="320" height="240" viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="autoBg" cx="0.5" cy="0.5" r="0.72">
+      <stop offset="0" stop-color="#0F2958"/>
+      <stop offset="1" stop-color="#070E23"/>
+    </radialGradient>
+    <linearGradient id="autoLink" x1="80" y1="120" x2="240" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6DF2FF"/>
+      <stop offset="1" stop-color="#FF7BBA"/>
+    </linearGradient>
+  </defs>
+  <rect x="26" y="22" width="268" height="196" rx="28" fill="url(#autoBg)" stroke="rgba(109,242,255,0.4)" stroke-width="2"/>
+  <circle cx="160" cy="120" r="54" stroke="rgba(109,242,255,0.45)" stroke-width="3" fill="rgba(109,242,255,0.08)"/>
+  <circle cx="160" cy="120" r="28" fill="rgba(255,123,186,0.18)" stroke="rgba(255,123,186,0.5)" stroke-width="3"/>
+  <path d="M160 90V70" stroke="url(#autoLink)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M160 170V150" stroke="url(#autoLink)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M190 120H210" stroke="url(#autoLink)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M110 120H130" stroke="url(#autoLink)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M136 96L121 81" stroke="rgba(109,242,255,0.4)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M184 144L199 159" stroke="rgba(255,123,186,0.45)" stroke-width="4" stroke-linecap="round"/>
+  <rect x="64" y="62" width="56" height="32" rx="12" fill="rgba(109,242,255,0.15)" stroke="rgba(109,242,255,0.4)" stroke-width="2"/>
+  <rect x="200" y="150" width="64" height="36" rx="14" fill="rgba(255,123,186,0.15)" stroke="rgba(255,123,186,0.4)" stroke-width="2"/>
+  <path d="M88 78H96" stroke="#6DF2FF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M224 168H232" stroke="#FF7BBA" stroke-width="4" stroke-linecap="round"/>
+  <path d="M80 188C100 188 116 204 136 204H184C204 204 220 188 240 188" stroke="rgba(109,242,255,0.2)" stroke-width="2" stroke-dasharray="10 8" stroke-linecap="round"/>
+</svg>
