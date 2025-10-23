@@ -1,0 +1,24 @@
+<svg width="320" height="240" viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="btsBg" x1="40" y1="32" x2="280" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101D44"/>
+      <stop offset="1" stop-color="#070E25"/>
+    </linearGradient>
+    <linearGradient id="btsNeon" x1="92" y1="70" x2="228" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6DF2FF"/>
+      <stop offset="1" stop-color="#FFD166"/>
+    </linearGradient>
+  </defs>
+  <rect x="28" y="24" width="264" height="192" rx="26" fill="url(#btsBg)" stroke="rgba(109,242,255,0.35)" stroke-width="2"/>
+  <rect x="72" y="60" width="120" height="80" rx="14" fill="rgba(12,30,64,0.8)" stroke="rgba(109,242,255,0.45)" stroke-width="2"/>
+  <path d="M84 110L151 78L176 94L204 80" stroke="url(#btsNeon)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="120" cy="100" r="12" fill="#6DF2FF" fill-opacity="0.7"/>
+  <circle cx="160" cy="90" r="10" fill="#FF7BBA" fill-opacity="0.6"/>
+  <rect x="96" y="156" width="152" height="48" rx="16" fill="rgba(255,123,186,0.08)" stroke="rgba(255,123,186,0.35)" stroke-width="2"/>
+  <path d="M112 176H232" stroke="rgba(109,242,255,0.35)" stroke-width="4" stroke-dasharray="10 12" stroke-linecap="round"/>
+  <circle cx="208" cy="84" r="28" fill="rgba(255,123,186,0.12)" stroke="rgba(255,123,186,0.4)" stroke-width="2"/>
+  <path d="M208 68L218 94H198L208 68Z" fill="rgba(255,123,186,0.4)"/>
+  <rect x="180" y="60" width="56" height="12" rx="6" fill="rgba(255,255,255,0.08)"/>
+  <path d="M64 204H256" stroke="rgba(109,242,255,0.2)" stroke-width="2" stroke-dasharray="6 10"/>
+  <rect x="196" y="44" width="40" height="12" rx="6" fill="rgba(109,242,255,0.25)"/>
+</svg>
