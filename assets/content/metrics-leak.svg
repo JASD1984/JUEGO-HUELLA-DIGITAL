@@ -1,0 +1,24 @@
+<svg width="320" height="240" viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="leakBg" x1="40" y1="28" x2="280" y2="212" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10214E"/>
+      <stop offset="1" stop-color="#070D22"/>
+    </linearGradient>
+    <linearGradient id="leakLine" x1="88" y1="152" x2="232" y2="96" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6DF2FF"/>
+      <stop offset="1" stop-color="#FF7BBA"/>
+    </linearGradient>
+  </defs>
+  <rect x="28" y="24" width="264" height="192" rx="28" fill="url(#leakBg)" stroke="rgba(109,242,255,0.4)" stroke-width="2"/>
+  <rect x="72" y="64" width="176" height="120" rx="18" fill="rgba(12,30,64,0.88)" stroke="rgba(109,242,255,0.45)" stroke-width="2"/>
+  <path d="M92 160L116 140L140 148L172 124L204 132L228 108" stroke="url(#leakLine)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="116" cy="140" r="8" fill="#6DF2FF"/>
+  <circle cx="172" cy="124" r="8" fill="#FFD166"/>
+  <circle cx="228" cy="108" r="8" fill="#FF7BBA"/>
+  <rect x="132" y="176" width="72" height="20" rx="10" fill="rgba(255,123,186,0.2)"/>
+  <path d="M88 92H232" stroke="rgba(109,242,255,0.25)" stroke-width="3" stroke-dasharray="8 12"/>
+  <path d="M76 204H244" stroke="rgba(109,242,255,0.2)" stroke-width="2" stroke-dasharray="10 12"/>
+  <path d="M214 72L240 48" stroke="rgba(255,123,186,0.3)" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 6"/>
+  <path d="M106 72L80 48" stroke="rgba(109,242,255,0.3)" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 6"/>
+  <path d="M152 68H168" stroke="#6DF2FF" stroke-width="4" stroke-linecap="round"/>
+</svg>
