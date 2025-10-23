@@ -1,0 +1,25 @@
+<svg width="320" height="240" viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="liveBg" x1="44" y1="28" x2="276" y2="212" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F214D"/>
+      <stop offset="1" stop-color="#070D22"/>
+    </linearGradient>
+    <linearGradient id="liveWave" x1="80" y1="156" x2="240" y2="156" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6DF2FF"/>
+      <stop offset="1" stop-color="#FF7BBA"/>
+    </linearGradient>
+  </defs>
+  <rect x="28" y="24" width="264" height="192" rx="28" fill="url(#liveBg)" stroke="rgba(109,242,255,0.4)" stroke-width="2"/>
+  <rect x="88" y="60" width="144" height="72" rx="24" fill="rgba(12,28,64,0.85)" stroke="rgba(109,242,255,0.45)" stroke-width="2"/>
+  <circle cx="122" cy="96" r="12" fill="#6DF2FF" fill-opacity="0.7"/>
+  <circle cx="160" cy="96" r="12" fill="#FFD166" fill-opacity="0.7"/>
+  <circle cx="198" cy="96" r="12" fill="#FF7BBA" fill-opacity="0.7"/>
+  <rect x="96" y="148" width="128" height="56" rx="20" fill="rgba(255,123,186,0.12)" stroke="rgba(255,123,186,0.4)" stroke-width="2"/>
+  <path d="M112 164C128 164 128 176 144 176C160 176 160 164 176 164C192 164 192 176 208 176" stroke="url(#liveWave)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M140 188H188" stroke="rgba(109,242,255,0.35)" stroke-width="4" stroke-linecap="round"/>
+  <rect x="70" y="68" width="18" height="40" rx="8" fill="rgba(109,242,255,0.2)"/>
+  <rect x="232" y="68" width="18" height="40" rx="8" fill="rgba(109,242,255,0.2)"/>
+  <path d="M64 204H256" stroke="rgba(109,242,255,0.2)" stroke-width="2" stroke-dasharray="8 10"/>
+  <circle cx="96" cy="60" r="6" fill="#6DF2FF"/>
+  <circle cx="224" cy="60" r="6" fill="#FF7BBA"/>
+</svg>
